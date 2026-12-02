@@ -1,0 +1,51 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,Region
+1001,2026-01-05,Laptop,Electronics,2,4500,Accra
+1002,2026-01-06,Mouse,Accessories,5,80,Kumasi
+1003,2026-01-08,Keyboard,Accessories,3,150,Cape Coast
+1004,2026-01-10,Monitor,Electronics,2,1200,Accra
+1005,2026-01-12,Laptop,Electronics,1,4500,Tamale
+1006,2026-01-15,Mouse,Accessories,8,80,Accra
+1007,2026-01-17,Printer,Electronics,2,950,Kumasi
+1008,2026-01-20,Keyboard,Accessories,4,150,Accra
+1009,2026-01-22,Monitor,Electronics,3,1200,Cape Coast
+1010,2026-01-25,Printer,Electronics,1,950,Tamale
+1011,2026-02-02,Laptop,Electronics,3,4500,Accra
+1012,2026-02-04,Mouse,Accessories,6,80,Kumasi
+1013,2026-02-07,Keyboard,Accessories,5,150,Accra
+1014,2026-02-09,Monitor,Electronics,2,1200,Tamale
+1015,2026-02-11,Printer,Electronics,3,950,Cape Coast
+1016,2026-02-14,Mouse,Accessories,10,80,Accra
+1017,2026-02-17,Laptop,Electronics,1,4500,Kumasi
+1018,2026-02-20,Monitor,Electronics,4,1200,Accra
+1019,2026-02-23,Keyboard,Accessories,6,150,Tamale
+1020,2026-02-26,Printer,Electronics,2,950,Accra
+1021,2026-03-03,Laptop,Electronics,2,4500,Kumasi
+1022,2026-03-05,Mouse,Accessories,12,80,Accra
+1023,2026-03-08,Monitor,Electronics,3,1200,Cape Coast
+1024,2026-03-10,Keyboard,Accessories,7,150,Tamale
+1025,2026-03-13,Printer,Electronics,4,950,Accra
+1026,2026-03-16,Laptop,Electronics,2,4500,Tamale
+1027,2026-03-19,Mouse,Accessories,9,80,Kumasi
+1028,2026-03-22,Monitor,Electronics,5,1200,Accra
+1029,2026-03-25,Keyboard,Accessories,4,150,Cape Coast
+1030,2026-03-28,Printer,Electronics,3,950,Kumasi
+1031,2026-04-02,Laptop,Electronics,4,4500,Accra
+1032,2026-04-05,Mouse,Accessories,15,80,Tamale
+1033,2026-04-08,Keyboard,Accessories,8,150,Kumasi
+1034,2026-04-11,Monitor,Electronics,4,1200,Accra
+1035,2026-04-14,Printer,Electronics,2,950,Cape Coast
+1036,2026-04-17,Laptop,Electronics,2,4500,Kumasi
+1037,2026-04-20,Mouse,Accessories,11,80,Accra
+1038,2026-04-23,Monitor,Electronics,3,1200,Tamale
+1039,2026-04-26,Keyboard,Accessories,6,150,Cape Coast
+1040,2026-04-29,Printer,Electronics,5,950,Accra
+1041,2026-05-03,Laptop,Electronics,3,4500,Tamale
+1042,2026-05-06,Mouse,Accessories,14,80,Accra
+1043,2026-05-09,Keyboard,Accessories,9,150,Kumasi
+1044,2026-05-12,Monitor,Electronics,6,1200,Accra
+1045,2026-05-15,Printer,Electronics,4,950,Tamale
+1046,2026-06-02,Laptop,Electronics,5,4500,Accra
+1047,2026-06-05,Mouse,Accessories,16,80,Kumasi
+1048,2026-06-08,Keyboard,Accessories,10,150,Accra
+1049,2026-06-11,Monitor,Electronics,5,1200,Cape Coast
+1050,2026-06-14,Printer,Electronics,6,950,Accra
